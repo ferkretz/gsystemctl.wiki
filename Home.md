@@ -19,3 +19,7 @@
 
 ![image](https://github.com/ferkretz/gsystemctl/assets/26621806/30efa81d-3554-4950-8ea8-d85b3ef8340d)
 
+## System commands menu (from v0.4.0):
+![image](https://github.com/user-attachments/assets/87836ef4-cb84-462e-b7e3-72113d0fcb31)
+
+
